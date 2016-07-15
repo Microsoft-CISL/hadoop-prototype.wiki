@@ -206,7 +206,7 @@ fs2img -b org.apache.hadoop.hdfs.server.common.TextFileRegionFormat s3a://bucket
 You should now have `blocks.csv` file in your local directory as well as a
 directory called `hdfs`. The `hdfs/name` directory contains the fsimage which
 is the directory structure that maps to block ids. This is a normal part of how
-HDFS works. The `blocks.csv` contains the mapping of to blocks in your s3 or
+HDFS works. The `blocks.csv` contains the mapping of blocks to file regions in your s3 or
 other storage (in the [HDFS-9806](https://issues.apache.org/jira/browse/HDFS-9806) specification, these are the tuples).
 
 ## Start HDFS
