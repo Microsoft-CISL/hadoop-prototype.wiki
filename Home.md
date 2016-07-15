@@ -241,7 +241,7 @@ from the Namenode logs. There should be a value listed as eg
 `DS-d2d2b174-d9d9-487b-a188-644c46b2fdf9`. It's different each time you run
 `fs2img`. At this point you should stop the Namenode and edit the config to set
 `hdfs.namenode.block.provider.id` to this `DS-<uuid>` value. Restart the
-namenode try to cat a file:
+Namenode and then try to cat a file:
 
 ```bash
 # We use `tail` in case it's a large file and we don't want to spew everything to the screen.
