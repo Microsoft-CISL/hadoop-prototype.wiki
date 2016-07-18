@@ -52,7 +52,7 @@ mkdir -p hadoop-run hadoop-run/conf/client hadoop-run/conf/nn hadoop-run/conf/dn
 cd hadoop-run
 ```
 
-Create a script (env.sh) that we will use to source our environment:
+Create a script (env.sh) that we will use to source our environment (Note that JAVA_HOME and HADOOP_HOME need to be changed to values for your system):
 
 ```bash
 #!/bin/bash
