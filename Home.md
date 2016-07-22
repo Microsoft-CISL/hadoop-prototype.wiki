@@ -154,7 +154,7 @@ We need three configuration files. One for the namenode, datanode, and for the c
     </property>
     <property>
         <name>dfs.datanode.data.dir</name>
-        <value>[PROVIDED]/<...>/hadoop-run/hdfs/data/</value>
+        <value>/<...>/hadoop-run/hdfs/data/</value>
     </property>
     <property>
         <name>dfs.datanode.address</name>
