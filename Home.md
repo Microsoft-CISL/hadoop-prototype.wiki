@@ -61,7 +61,7 @@ export HADOOP_HOME=/path/to/hadoop/checkout/hadoop-dist/target/hadoop-2.8.0-SNAP
 export HADOOP_CONF_DIR=$(pwd)/conf
 export HADOOP_LOG_DIR=$(pwd)/log
 PATH="$HADOOP_HOME"/bin:$PATH
-export HADOOP_CLASSPATH=$(hadoop classpath):"$HADOOP_HOME"/share/hadoop/tools/lib/*
+export HADOOP_CLASSPATH="$HADOOP_HOME"/share/hadoop/tools/lib/*
 export HADOOP_USER_CLASSPATH_FIRST=true
 
 fs2img () {
